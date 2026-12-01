@@ -1,0 +1,9 @@
+project: savantenvs/opendps
+target: fuzz_uframe_protocol
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_uframe_protocol/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_uframe_protocol
+    libfuzzer: true
+    timeout: 5

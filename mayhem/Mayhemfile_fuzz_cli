@@ -1,0 +1,9 @@
+project: savantenvs/opendps
+target: fuzz_cli
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_cli/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_cli @@
+    afl: true
+    timeout: 5

@@ -1,0 +1,9 @@
+project: savantenvs/opendps
+target: fuzz_serial
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_serial/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_serial
+    libfuzzer: true
+    timeout: 5
